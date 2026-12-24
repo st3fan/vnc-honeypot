@@ -32,3 +32,9 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Local build & honeypot logs
+/whitbypowerplant
+/honeypot.jsonl
+*.jsonl
+*.png
