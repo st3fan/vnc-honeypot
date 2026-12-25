@@ -1,4 +1,4 @@
-![Whitby Generating Station — VNC Honeypot](docs/header.png)
+![Whitby Generating Station — VNC Honeypot](docs/night-shift.png)
 
 A hardened, zero-dependency Go VNC honeypot that impersonates the **Whitby Generating Station** Hydro Control Panel SCADA HMI. It serves live simulated hydroelectric telemetry with interactive switches while logging every RFB request, auth attempt, keystroke, and UI click. See the [Full Documentation](docs/DOCUMENTATION.md) for CLI flags, local builds, and log schema.
 
