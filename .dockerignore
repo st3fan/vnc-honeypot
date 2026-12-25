@@ -3,6 +3,7 @@
 Dockerfile
 .dockerignore
 README.md
+docs/
 whitbypowerplant
 *.jsonl
 honeypot.jsonl

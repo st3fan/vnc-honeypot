@@ -37,4 +37,4 @@ go.work.sum
 /whitbypowerplant
 /honeypot.jsonl
 *.jsonl
-*.png
+/*.png
